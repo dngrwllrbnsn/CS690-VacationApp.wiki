@@ -1,7 +1,7 @@
 Welcome to the CS690-VacationApp wiki!
 
 ### Business Requirement
-Create software application that helps people (vacationers) document their vacation data & photos in a convenient format.
+Create a software application that helps people (vacationers) document their vacation data & photos in a convenient format.
 
 ### Use Cases
 * UC1: Collect and store photos and corresponding data
