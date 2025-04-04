@@ -1,10 +1,28 @@
-Welcome to the CS690-VacationApp wiki!
+# Scenario: A Day in the Life of Marco
+### Morning
+Marco sits on the balcony of his beachside hotel, sipping coffee and admiring the sunrise. He takes a photo on his phone, thinking, “This view is unforgettable.” But when he scrolls through his gallery, it’s filled with random shots from other trips, and he struggles to remember where and when they were taken.
 
-### Business Requirement
+### Late Morning
+While exploring a local market, Marco buys a handcrafted bowl and scribbles the price and shop name on a scrap of paper. “I’ll want to remember this later,” he says, stuffing the note into his pocket, where it joins other crumpled notes from the past week.
+
+### Lunch
+At lunch, Marco overhears another traveler talking about their blog. “I document every trip with notes, photos, and costs,” they say. Marco nods, wishing he had a simple way to keep track of his experiences without needing a full blog setup.
+
+### Afternoon
+After lunch, Marco hikes up a hill to visit a famous temple. He loves the view but forgets the name of the guide who shared interesting stories about the site. “I should’ve written it down somewhere,” he thinks as he heads back down.
+
+### Evening
+Back at the hotel, Marco flips through his notebook to organize his thoughts about the day. Between half-written entries and missing details, it’s hard to make sense of it all. “I need something to help me track my trips better,” he sighs, resolving to find a more structured way to journal.
+
+<br>
+
+# Business Requirement
 Create a software application that helps people (vacationers) document their vacation data & photos in a convenient format.
 
-### Use Cases
-* UC1: Collect and store photos and corresponding data
+<br>
+
+# Use Cases
+### UC1: Collect and store photos and corresponding data
   * FR1: [Vacationer takes/uploads existing photos](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/1)
     * NF1: [Photo uploads should take less than 5 seconds](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/6)
   * FR2: [App stores picture metadata](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/2)
@@ -15,9 +33,7 @@ Create a software application that helps people (vacationers) document their vac
   * FR5: [Photo gallery will be searchable/filterable](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/5)
     * NF4: [UI should be intuitive](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/9)
 
-<br>
-
-* UC2: Collect expense data
+### UC2: Collect expense data
   * FR6: [User enters expenses](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/10)
     * NF5: [Expenses shouldn't take longer than 5 seconds to log](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/14)
     * NF6: [App should be secure to hold financial data](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/15)
@@ -27,9 +43,7 @@ Create a software application that helps people (vacationers) document their vac
   * FR9: [Expense tracking service](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/13)
     * NF8: [Visualize expenses](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/17)
 
-<br>
-
-* UC3: Collect vacationer notes
+### UC3: Collect vacationer notes
   * FR10: [User inputs notes (text, voice, voice-to-text)](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/18)
     * NF10: [Voice-to-text conversion should be at least 90% accurate](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/22)
     * NF12: [Multiple languages should be allowed for voice-to-text capability](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/24)
@@ -38,9 +52,7 @@ Create a software application that helps people (vacationers) document their vac
     * NF11: [Notes should be available offline with automated syncing the next time online](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/23)
   * FR12: [Notes should be searchable/filterable](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/20)
 
-<br>
-
-* UC4: App will compile/summarize/visualize daily activity
+### UC4: App will compile/summarize/visualize daily activity
   * FR13: [Daily activity will be automatically compiled](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/25)
     * NF13: [Compiling into a daily log should take no longer than 5 seconds](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/29)
     * NF14: [Daily log compilation should be able to occur offline](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/30)
