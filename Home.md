@@ -64,5 +64,6 @@ Create a software application that helps people (vacationers) document their vac
 <br>
 
 # Constraints
-* Must use .NET framework and C# language
+* Must use .NET framework and C# language+
+* UI will be a .NET console project
 * Must recognize & generate common file formats (PDF, xlsx, jpeg, etc.)
