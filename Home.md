@@ -61,6 +61,8 @@ Create a software application that helps people (vacationers) document their vac
     * NF15: [Log file formats should look professional](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/31)
   * FR16: [App will automatically visualize daily events](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/28)
 
+<br>
+
 # Constraints
 * Must use .NET framework and C# language
 * Must recognize & generate common file formats (PDF, xlsx, jpeg, etc.)
