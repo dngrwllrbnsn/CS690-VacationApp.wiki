@@ -26,7 +26,7 @@ Create a software application that helps people (vacationers) document their vac
   * FR1: [App stores picture metadata](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/2)
     * NF1: [Metadata extraction capability should be available offline with automated syncing the next time online](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/7)
   * FR2: [Vacationer adds notes/tags to photos](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/3) (if desired)
-  * FR3: [Photo gallery will be text-searchable/filterable](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/32)
+  * FR3: [Photo data will be text-searchable/filterable](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/32)
     * NF2: [UI should be intuitive](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/9)
 
 ### UC2: Collect expense data
