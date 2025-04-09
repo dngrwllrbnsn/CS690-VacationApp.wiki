@@ -17,7 +17,7 @@ Back at the hotel, Marco flips through his notebook to organize his thoughts abo
 <br>
 
 # Business Requirement
-Create a software application that helps people (vacationers) document their vacation data & photos in a convenient format.
+Create a software application that helps people (vacationers) document their vacation & photo data in a convenient format.
 
 <br>
 
