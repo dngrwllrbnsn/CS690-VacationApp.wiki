@@ -49,7 +49,7 @@ Create a software application that helps people (vacationers) document their vac
     * NF7: [Compiling into a daily log should take no longer than 5 seconds](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/29)
     * NF8: [Daily log compilation should be able to occur offline](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/30)
   * FR12: [Vacationer can edit the daily log](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/26)
-  * FR13: [Daily log should be exportable (as plain text or CSV)](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/27)
+  * FR13: [Daily log should be exportable](https://github.com/dngrwllrbnsn/CS690-VacationApp/issues/27)
 
 <br>
 
