@@ -181,7 +181,7 @@ Timeline:
 
 Enter an option (1-4): ____
 
-## Export Daily Log
+### Export Daily Log
 Select date (MM-DD-YYYY or 'today'): 03-26-2025
 <br>Export format:
 1. Plain Text (.txt)
