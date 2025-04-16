@@ -1,139 +1,198 @@
 # Vacation Journal
 
-* Enter a year
-* Select task > Enter a new trip OR Choose an existing trip
-  * Enter a new trip
-    * What would you like to do (select from the following options)?
-      * 1. Photo Metadata
-        * Browsing: C\Users\User\Pictures
-        * Select from the available folders:
-          * List of folders
-            * (After selecting folder) List of photos
-              * Enter the name of the photo you would like to view/add: (user input)
-                * App displays/extracts metadata (date taken, size, coords, etc.--if available)
-                * App displays newly extracted metadata to the user
-                * Ask user if they would like to add any notes or tags to this photo? (Y/N): (user input)
-                  * Enter notes or tags (separated by underscores?): (user input such as sunset_Aspen_Mount Everest_restaurant_food)
-                  * Notify user that the metadata was saved successfully
-                    * What would you like to do now (select from the following options)?
-                      * Home
-                      * Add another photo
-      * 2. Notes
-        * Enter 'VIEW' to view a list of saved notes OR 'ADD' to add a new note: (user input)
-          * VIEW
-            * Display list of notes
-            * Enter 'SELECT' to select a note from the list or 'SEARCH' to filter the list: (user input)
-              * SELECT
-                * Enter the name of the note you wish to view/edit: (user input)
-                * Display note
-                  * Would you like to edit this note? (Y/N)
-                    * Y
-                      * Would you like to 'ADD' or 'REMOVE' text from this note? (user input)
-                        * ADD
-                          * What would you like to add? (user input)
-                            * Append new text to note
-                              * Done adding? (Y/N)
-                                * Y
-                                  * Display modified note
-                                  * What would you like to do now (select from the following options)?
-                                    * HOME
-                                    * Back to notes list
-                                * N
-                                  * LOOP back to 'What would you like to add?' until user is done
-                        * REMOVE
-                          * What would you like to remove (exact text)? (user input)
-                            * Remove exact text phrase from note
-                              * Done removing? (Y/N)
-                                * Y
-                                  * Display modified note
-                                  * What would you like to do now (select from the following options)?
-                                    * HOME
-                                    * Back to notes list
-                                * N
-                                  * Loop back to 'What would you like to remove (exact text)?' until user is done
-                    * N
-                      * What would you like to do next (select from below)?
-                        * HOME
-                        * Go back to notes list
-              * SEARCH
-                * Please enter a tag to filter the notes: (user input)
-                  * Filter notes based on tag text
-                  * Display filtered notes list
-                  * Use function for 'Enter the name of the note you wish to view/edit:' shown above for SELECT option
-          * ADD
-            * Enter your note: (user input)
-              * Would you like to add tags to this note? (Y/N)
-                * Y
-                  * Add tags (separate by underscores?): (user input such as hiking_restaurant_Italy)
-                * N
-              * Note Saved!
-           * What would you like to do next (select from below)?
-             * HOME
-             * Go back to Notes
-      * 3. Expenses
-        * Enter 'VIEW' to view a pre-existing list of expenses OR 'ADD' to add a new expense: (user input)
-          * VIEW
-            * Display list of expenses
-            * Enter the name of the expense you would like to view/edit: (user input)
-              * Display expense
-              * Would you like to edit this expense? (Y/N)
-                * Y
-                  * Enter what item you would like to edit (Amount, Currency, Category): (user input)
-                    * Enter a new Amount (decimal) OR Currency (USD, EUR, JPY, GBP) OR Category (lodging, transportation, food, activity): (user input)
-                      * If Amount or Currency
-                        * If Currency is !equal to local currency
-                          * Converting to local currency (USD)
-                      * Expense updated!
-                * N
-              * Function: What would you like to do next (select from below)?
-                * HOME
-                * Go back to Expenses
-          * ADD
-            * Enter an Amount (decimal): (user input)
-              * Is (display Amount) correct? (Y/N)
-                * Y
-                  * (Exit and move to next item)
-                * N
-                  * LOOP back to 'Enter an Amount'
-            * Enter currency (USD, EUR, GBP, JPY): (user input)
-              * You chose (display Currency)
-              * If Currency !equal to local Currency
-                * Converting to local currency (USD)...
-                * Convert Amount to USD
-                * Display:
-                  * Converted: $(decimal)
-            * Enter category (transportation, lodging, food, activity): (user input)
-            * Expense saved!
-              * Display expense
-            * Function for 'What would you like to do next (choose from below)?'
-              * HOME
-              * Go back to Expenses
-      * 4. View Daily Log
-        * Display list of daily logs
-        * Choose a date to view/edit: (user input)
-          * Display daily log
-          * What would you like to do next (choose from below)?
-            * 1. View notes
-              * Display associated notes
-            * 2. View expenses
-              * Display associated expenses
-            * 3. Export
-              * Enter the format you would like to export the daily log (TXT or CSV): (user input)
-                * Log exported to: C:\Users\User\Documents\DailyLogs\date.txt
-            * 4. Return home
-  * Choose an existing trip
-    * Display list of existing trips
-      * Which trip would you like to look at? (user input)
-        * What would you like to look at?
-          * Photo data
-          * Notes
-          * Expenses
-          * Daily logs
-    * Push user to above pages already written out, but filtered based on their trip selection
-      * Example: Here's a list of notes/photos/expenses/daily logs from (user's chosen trip)
-    * What would you like to do next (select from below):
-      * HOME
-      * Choose another existing trip
-        * LOOP back to 'Display list of existing trips'
+***
 
+## Main Menu
+1. Select/Manage Vacations
+2. Photos Management
+3. Expense Tracking
+4. Notes
+5. Daily Logs
+6. Settings
+7. Exit
 
+Enter an option (1-7): ____
+
+***
+
+## Vacation Management
+Current vacation: (display current vacation) [trip dates]
+
+All vacations:
+List of trips in the format:
+<br> ID | Name | Destination | Dates (e.g.- 001 | Spring Break 2025 | Venice, Italy | Mar 24-31, 2025)
+
+1. Select current vacation
+2. Create new vacation
+3. Edit vacation details
+4. Delete vacation
+5. Back to main menu
+
+Enter an option (1-5): ____
+
+### Create new vacation
+* Vacation Name: ____
+* Destination: ____
+* Start Date (MM-DD-YYYY): ____
+* End Date (MM-DD-YYYY): ____
+* Notes (optional): ____
+
+Creating vacation...
+<br>Vacation "(name)" saved successfully!
+<br>Set as active vacation? (Y/N): ____
+
+Vacation "(name)" is now active
+
+Press any key to return to Vacation Management
+
+### Select Active Vacation
+Enter vacation ID: ____
+
+Vacation "(name)" is now active
+<br>All operations will apply to this vacation until active vacation is changed
+
+Press any key to return to Vacation Management
+
+***
+
+## Photos Management (UC1)
+1. View photos list
+2. Add photo metadata
+3. Add notes/tags to a photo
+4. Search photos
+5. Filter photos
+6. Back to main menu
+
+Enter an option (1-6): ____
+
+### View Photos List
+List of photos in format: 
+<br> ID | Date | Location | Tags | Notes(?)
+
+Enter a photo ID to view its details or 'b' to go back: ____
+
+### Photo Details
+Photo ID: 001
+
+Path: /vacations/2025_spring/img001.jpg
+Date: 03-26-2025 19:45
+Location: Venice, Italy
+Tags: gondola, canals, sunset
+Notes: Peaceful gondola journey through Venice canals
+
+1. Add/Edit Notes
+2. Add/Edit Tags
+3. Back to Photo List
+4. Back to main menu
+
+Enter an option (1-4): ____
+
+***
+
+## Expense Tracking (UC2)
+1. Add New Expense
+2. View Expenses
+3. Expense Summary
+4. Set Preferred Currency
+5. Back to main menu
+
+Enter an option (1-5): ____
+
+### Add New Expense
+* Amount: ____
+* Currency (USD/EUR/GBP/JPY/etc.): ____
+* Category (Accommodation/Activities/Food/Miscellaneous/Transportation): ____
+* Description (optional): ____ (e.g.- Gondola ride through Venetian canals)
+
+Saving expense...
+<br> Expense saved!
+
+1. Add another expense
+2. Back to expense menu
+3. Back to main menu
+
+Enter an option (1-3): ____
+
+### Expense Summary
+Current expenses for "(active vacation)"
+<br> Total in (preferred currency; e.g.-USD): $xxxx.xx
+
+By Category:
+- Accommodation: $xxx.xx
+- Activities: $xxx.xx
+- Food: $xxx.xx
+- Miscellaneous: $xxx.xx
+- Transportation: $xxx.xx
+
+Press any key to return...
+
+***
+
+## Notes
+1. Create New Note
+2. View Notes
+3. Search Notes
+4. Back to main menu
+
+Enter an option (1-4): ____
+
+### Create New Note
+* Title:
+* Content (end with empty line):
+<br> Hired a gondolier.
+<br> Took gondola through Venetian canals.
+<br> Made stops visiting local shops.
+<br> Had an amazing dinner at a local cafe.
+<br> It was the best bolognese I've ever had!
+<br> The server's name was Cecilia.
+<br> I need to leave a glowing review for the incredible service!
+<br> [empty line]
+
+Note saved successfully!
+
+1. Create another note
+2. Back to Notes menu
+3. Back to main menu
+
+Enter an option (1-3): ____
+
+***
+
+## Daily Logs
+
+Select date (MM-DD-YYYY or 'today'): 03-26-2025
+
+Daily summary: 03-26-2025
+<br>Expenses: $432.83
+<br>Notes: 3
+<br>Photos: 12
+
+Timeline:
+09:45 - Photo: Delicious breakfast
+10:15 - Expense: $25.00 - Food - breakfast at hotel
+13:30 - Photo: Gondola ride
+14:00 - Expense: $91.19
+...
+
+1. Edit Daily Log
+2. Export Daily Log
+3. View Log for Different Date
+4. Back to main menu
+
+Enter an option (1-4): ____
+
+## Export Daily Log
+Select date (MM-DD-YYYY or 'today'): 03-26-2025
+<br>Export format:
+1. Plain Text (.txt)
+2. CSV (.csv)
+3. Back
+
+Enter option (1-3): ____
+
+File path to save (default: vacation_log_03262025.txt): ____
+
+Exporting...
+<br>Daily log for "(date)" exported successfully! File saved to: (path)
+
+Press any key to return...
