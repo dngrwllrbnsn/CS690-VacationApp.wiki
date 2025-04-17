@@ -128,7 +128,7 @@ Press any key to return...
 
 ***
 
-## Notes
+## Notes (UC3)
 1. Create New Note
 2. View Notes
 3. Search Notes
@@ -158,7 +158,7 @@ Enter an option (1-3): ____
 
 ***
 
-## Daily Logs
+## Daily Logs (UC4)
 
 Select date (MM-DD-YYYY or 'today'): 03-26-2025
 
