@@ -1,7 +1,7 @@
 This documentation is intended to show a person how to run and use the VacationApp application.
 
 ## Run the application
-* You can follow the steps in the [deployment documentation](https://github.com/dngrwllrbnsn/CS690-VacationApp/wiki/Deployment-Documentation) to run it in your local.
+* You can follow the steps in the [deployment documentation](https://github.com/dngrwllrbnsn/CS690-VacationApp/wiki/Documentation:-Deployment) to run it in your local.
 
 ## Usage
 * You will face a menu to select a number of options from (shown in image below):
