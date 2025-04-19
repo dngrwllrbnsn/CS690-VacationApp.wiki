@@ -74,6 +74,21 @@ This documentation is intended to show a person how to run and use the VacationA
 ***
 ### Managing Notes
 * Select `Notes`
+* You may view a list of all notes associated with the currently active vacation by selecting `View All Notes`
+<br>![image](https://github.com/user-attachments/assets/34cd43d0-7b5f-402d-812d-1e32dfe80ed4)
+* To ADD a new note, select `Create New Note` and enter any note details you would like to include (note title, tags, content). Make sure to follow the prompt's instructions to type "END" on a separate line to indicate you are done composing your note contents!
+<br> ![image](https://github.com/user-attachments/assets/b7e55979-4101-4231-b236-fbbe0daf30c0)
+* To EDIT/DELETE a note, select `View All Notes`, then enter the ID associated with the note you wish to edit.
+  * Select `Edit Note` or `Delete Note`
+    * Make any modifications to the note you would like (change the title, tags, content) OR follow the prompts to delete the note
+      * Any edits you make will replace the current items in their respective fields
+* To FILTER through your notes list and have the app list only the notes associated with your search text, select `Search Notes`. You will be prompted to:
+  * `Search by Text`
+    * Enter the text you wish to find from within any note's content and the app will return a list of notes containing that text 
+      * The search is case & word sequence-sensitive (e.g.- a note containing the text "Took a ferry from Northern Ireland to Scotland", searching "a ferry to" WILL NOT provide any search results whereas searching "a ferry from" WILL display this note as a result)
+  * `Search by Tag`
+    * Entering any tag that you included when composing your notes will return a list of those notes associated with whatever tag you enter in this field (only one tag may be entered at a time)
+  * To return to the Notes Menu, select `Back`
 ***
 ### Daily Logs
 * Select `Daily Log`
