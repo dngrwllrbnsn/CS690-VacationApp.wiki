@@ -18,10 +18,9 @@ This document will assist developers with replicating the development environmen
 If you can see the tests passing, you are successfully in the development environment.
 ***
 ### Running
-* Go inside the project directory
-  * `cd VacationApp` CD into solution
-  * `cd VacationApp` CD into project
-  * `dotnet run`
+* Confirm you are within the project directory with either `ls -l` or `ls` commands
+<br>![image](https://github.com/user-attachments/assets/478eb899-8288-4632-8835-37ecbe086927)
+  * `dotnet run` to run the applciation
 ***
 ### Development
 The VacationApp repository is protected so that you cannot directly commit to the main branch. Please follow the steps below to contribute to the project:
@@ -34,5 +33,9 @@ The VacationApp repository is protected so that you cannot directly commit to th
 ### Making a release
 * Inside the solution directory
   * `dotnet publish`
+  * Navigate to the release folder and `Open in Integrated Terminal`
+<br>![image](https://github.com/user-attachments/assets/66ab624c-cdf4-4422-ab83-f9426b9073f4)
+  * Confirm you are within the release directory with the `ls` or  `ls -l` command
+<br>![image](https://github.com/user-attachments/assets/5dff89c0-df0c-4c24-b967-c14fe24e1f7c)
   * `zip -r VacationApp.zip *` to create the zip file of the executables
-* Create a new release in GitHub with the appropriate version number and notes
+* Create a new release in GitHub with the appropriate version number and notes; include the zip file as an attachment
