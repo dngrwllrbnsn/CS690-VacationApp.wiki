@@ -14,13 +14,29 @@ This document will assist developers with replicating the development environmen
 * CD into the VacationApp console project
   * `cd VacationApp`
 * Run the test command
-  * dotnet test
+  * `dotnet test`
+
 If you can see the tests passing, you are successfully in the development environment.
 ***
+
+### Modifying Tests
+You may edit/add/remove test items in directory: `VacationApp.Tests/TestClass.cs`
+
+* To run your tests, enter the command:
+  * `dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:Threshold=80`
+* To generate & view a detailed html report of your tests:
+  * Install the report generator (if not already installed)
+    * `dotnet tool install -g dotnet-reportgenerator-global.tool`
+  * Generate the report from your cobertura.xml file by inputting the below command _(make sure you are in the correct working directory!)_
+    * `reportgenerator -reports:"./coverage.cobertura.xml" -targetdir:"cobertura" -reporttypes:html`
+
+
+***
+
 ### Running
 * Confirm you are within the project directory with either `ls -l` or `ls` commands
 <br>![image](https://github.com/user-attachments/assets/478eb899-8288-4632-8835-37ecbe086927)
-  * `dotnet run` to run the applciation
+  * `dotnet run` to run the application
 ***
 ### Development
 The VacationApp repository is protected so that you cannot directly commit to the main branch. Please follow the steps below to contribute to the project:
