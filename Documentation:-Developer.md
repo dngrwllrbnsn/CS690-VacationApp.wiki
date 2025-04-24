@@ -20,8 +20,9 @@ If you can see the tests passing, you are successfully in the development enviro
 ***
 
 ### Modifying Tests
-You may edit/add/remove test items in directory: `VacationApp.Tests/TestClass.cs`
+Make sure you are in a separate branch that will be reviewed before merging.
 
+Edit/add/remove tests in directory: `VacationApp.Tests/TestClass.cs`:
 * To run your tests, enter the command:
   * `dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:Threshold=80`
 * To generate & view a detailed html report of your tests:
