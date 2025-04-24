@@ -23,8 +23,9 @@ If you can see the tests passing, you are successfully in the development enviro
 Make sure you are in a separate branch that will be reviewed before merging.
 
 Edit/add/remove tests in directory: `VacationApp.Tests/TestClass.cs`:
-* To run your tests, enter the command:
-  * `dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:Threshold=80`
+* To run your tests and have the console display a mini-report using coverlet:
+  * Install the coverlet package: `dotnet add package coverlet.msbuild`
+  * Run your tests with `dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:Threshold=80`
 * To generate & view a detailed html report of your tests:
   * Install the report generator (if not already installed)
     * `dotnet tool install -g dotnet-reportgenerator-global.tool`
