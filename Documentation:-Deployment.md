@@ -11,5 +11,5 @@ This document is intended for a semi-technical person to run and maintain the ap
 * Open a new Windows PowerShell environment (or whatever your system may implement CLI commands with)
 * Navigate to the directory in which you have chosen to unzip the file
 * Run the following command in the terminal
-  * `dotnet .\VacationApp.dll`
+  * `dotnet VacationApp.dll`
 * See [User Documentation](https://github.com/dngrwllrbnsn/CS690-VacationApp/wiki/Documentation:-User) for app features
